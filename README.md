@@ -13,26 +13,10 @@ assets/Mijash_Bhugai_CV.pdf CV used by "View CV" and "Download"
 assets/favicon.svg          browser tab icon
 ```
 
-## Publish on GitHub Pages (free)
+## Hosting
 
-1. On GitHub, create a new **public** repository named exactly `mijash09.github.io`.
-2. Upload every file and the `assets` folder to the repository root, keeping the same structure.
-3. Open the repository's **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
-4. After a minute or two, the site is live at **https://mijash09.github.io/**.
-
-## Connect mijashbhugai.com.np
-
-The `CNAME` file in this folder already tells GitHub Pages to use **mijashbhugai.com.np**. Keep it in the repository.
-
-1. **Cloudflare (free DNS):** create an account at cloudflare.com and click **Add a domain**. Enter `mijashbhugai.com.np`, choose the **Free** plan, and note the two nameservers Cloudflare gives you.
-2. **Cloudflare DNS records:** in **DNS → Records**, add these and set each one to **DNS only** (grey cloud):
-   - A `@` → `185.199.108.153`
-   - A `@` → `185.199.109.153`
-   - A `@` → `185.199.110.153`
-   - A `@` → `185.199.111.153`
-   - CNAME `www` → `mijash09.github.io`
-3. **register.com.np:** sign in, open the domain and replace its nameservers with the two from Cloudflare. Mercantile approves the change by hand, which can take up to 24 hours.
-4. **GitHub:** go to **Settings → Pages → Custom domain**, enter `mijashbhugai.com.np` and save. Once the DNS check passes, tick **Enforce HTTPS**.
+The site is hosted free on **Cloudflare Pages**, connected to this GitHub repository, at **https://mijashbhugai.com.np**.
+Any change committed to the `main` branch is published automatically within about a minute.
 
 ## Common edits
 

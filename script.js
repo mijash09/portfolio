@@ -47,6 +47,18 @@
     });
   });
 
+  // Copy citation
+  document.querySelectorAll('.cite-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-cite');
+      var label = btn.textContent;
+      function done(msg) { btn.textContent = msg; setTimeout(function () { btn.textContent = label; }, 1800); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done('Citation copied ✓'); }, function () { window.prompt('Copy this citation:', text); });
+      } else { window.prompt('Copy this citation:', text); }
+    });
+  });
+
   // Gentle fade-in as sections enter the viewport
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {

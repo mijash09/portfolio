@@ -74,13 +74,29 @@
       </header>
 
       <section id="publication" class="reveal">
-        <div class="sh"><h2>Publication</h2><span>Conference</span></div>
+        <div class="sh"><h2>Publication</h2><span>Conference paper</span></div>
         <article class="e">
-          <div class="w tn"><b>IOEGC</b>2024</div>
+          <div class="w"><b>IOEGC</b><em class="status">Accepted</em></div>
           <div>
             <h3>LoRa-Based Emergency Response System for Mountaineers and Trekkers</h3>
-            <p class="m">IOE Graduate Conference · <em class="status">Accepted</em></p>
-            <p>A system that sends emergency alerts and GPS location over LoRa from mountain areas without cellular coverage. I worked on hardware integration with ESP32, LoRa and GPS modules, ran system testing and contributed to the manuscript.</p>
+            <p class="au">Nabin Shrestha, Anisha Bhandari, <strong>Mijash Bhugai</strong>, Anil Poudel, Smita Adhikari</p>
+            <p class="m">IOE Graduate Conference · Paschimanchal Campus, IOE, Tribhuvan University</p>
+            <p>A wearable sender node (ESP32, GPS and LoRa) lets a trekker send an SOS with their coordinates at the press of a button. A LoRa base station forwards it to a Node.js and MongoDB backend, and a Flutter app shows rescue teams live and past locations on OpenStreetMap. I worked on hardware integration with ESP32, LoRa and GPS modules, ran system testing and contributed to the manuscript.</p>
+            <dl class="kf">
+              <div><dt>Field tests</dt><dd class="tn">10 in Pokhara</dd></div>
+              <div><dt>Range tested</dt><dd class="tn">1.57–2.96 km</dd></div>
+              <div><dt>Average delay</dt><dd class="tn">2.09 s</dd></div>
+              <div><dt>Average SNR</dt><dd class="tn">+7 dB</dd></div>
+            </dl>
+            <details class="abs">
+              <summary>Abstract</summary>
+              <p>The rising popularity of trekking in Nepal’s mountainous regions highlights the need for an efficient and reliable emergency response system. Current communication methods, including walkie-talkies and satellite phones, face significant limitations in cost, coverage, and practicality in remote terrain. This paper presents the design and prototype implementation of a LoRa-based emergency response system by leveraging LoRa’s long-range and low-power communication capabilities. The proposed solution enables trekkers equipped with wearable sender nodes to transmit emergency SOS alerts along with their GPS coordinates by pressing a panic button. A designated base station receives these signals via a LoRa communication link and forwards the data to a backend server developed using Node.js and MongoDB for validation and storage. The processed location data is then transmitted in real time through Socket.IO to a Flutter-based mobile application, allowing rescue teams to monitor trekkers’ live and historical locations on an OpenStreetMap interface. This system is ideal for deployment in extreme environmental conditions and expected to significantly enhance trekking safety and rescue operations, paving the way for improved adventure experiences in remote mountainous regions.</p>
+            </details>
+            <div class="pub-actions">
+              <a class="btn btn-pri" href="assets/papers/LoRa_Emergency_Response_System_IOEGC.pdf" target="_blank" rel="noopener">Read paper (PDF)</a>
+              <a class="btn btn-sec" href="assets/papers/LoRa_Emergency_Response_System_IOEGC.pdf" download>Download</a>
+              <button class="btn-txt cite-btn" type="button" data-cite="N. Shrestha, A. Bhandari, M. Bhugai, A. Poudel and S. Adhikari, “LoRa-Based Emergency Response System for Mountaineers and Trekkers,” IOE Graduate Conference, Institute of Engineering, Tribhuvan University, Nepal (accepted).">Copy citation</button>
+            </div>
           </div>
         </article>
       </section>
